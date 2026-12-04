@@ -3,7 +3,7 @@ import type { WalnutBaseContext } from './walnut';
 /** @walnut_method
  * name: Split and Store
  * description: Split string ${inputString} by ${delimiter} and store index ${index} in $[outputVar]
- * actionType: custom_split_and_store
+ * actionType: custom_split_and_store1
  * context: shared
  * needsLocator: false
  * category: Data Processing
